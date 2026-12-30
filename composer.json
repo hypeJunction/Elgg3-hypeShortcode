@@ -16,7 +16,7 @@
 		}
 	],
 	"extra": {
-		"installer-name": "hypeShortcode"
+		"installer-name": "hypeshortcode"
 	},
 	"require": {
 		"composer/installers": "^2.0",
