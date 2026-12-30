@@ -23,12 +23,11 @@
     "php": ">=8.3",
     "ext-intl": "*",
     "composer/installers": "^2.0",
-    "elgg/elgg": "~7.0.0"
+    "elgg/elgg": "^7.0"
   },
   "autoload": {
     "psr-4": {
       "hypeJunction\\\\Shortcodes\\\\": "classes/hypeJunction/Shortcodes/"
     }
-  },
-  "version": "1.2.0"
+  }
 }
