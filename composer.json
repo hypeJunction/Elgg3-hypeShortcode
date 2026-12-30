@@ -19,7 +19,7 @@
         "installer-name": "hypeShortcode"
     },
     "require": {
-        "php": ">=8.2",
+        "php": ">=7.4",
         "composer/installers": "^2.0",
         "elgg/elgg": "^3.3"
     },
